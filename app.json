@@ -1,0 +1,15 @@
+{
+  "id": "player",
+  "version": "1.0.0",
+  "format": 4,
+  "name": {"tr": "Player", "en": "Player", "de": "Player", "zh": "Player"},
+  "summary": {
+    "tr": "DVD, Blu-ray, müzik CD'si ve ISO oynatır; korumasız diskleri kitaplığına kopyalar.",
+    "en": "Plays DVD, Blu-ray, audio CD and ISO, and copies unprotected discs to your library.",
+    "de": "Spielt DVD, Blu-ray, Audio-CD und ISO und kopiert ungeschützte Discs in deine Mediathek.",
+    "zh": "播放 DVD、蓝光、音乐 CD 和 ISO，并将无保护的光盘复制到媒体库。"
+  },
+  "icon": "disc",
+  "colors": ["#ff8a3c", "#d6421e"],
+  "abilities": ["disc"]
+}
