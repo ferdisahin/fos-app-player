@@ -9,7 +9,7 @@ Plays DVDs, Blu-ray discs, audio CDs and disc images (ISO) on FOS TV, and copies
 - **Copy the whole disc:** an ISO file, byte for byte.
 - Copies go to the device, a USB drive or a network folder (SMB), and films and series appear in the library. The page shows the progress and the time left. Copying goes on in the background and can be cancelled at any time; the unfinished file is removed.
 
-An app for [FOS TV](https://github.com/ferdisahin/fos-tv) 0.9.16 or later. [How apps work](https://github.com/ferdisahin/fos-tv/blob/main/docs/apps.md).
+An app for [FOS TV](https://github.com/ferdisahin/fos-tv) 0.9.17 or later. [How apps work](https://github.com/ferdisahin/fos-tv/blob/main/docs/apps.md).
 
 ## Protected discs
 
@@ -37,7 +37,7 @@ docker build --platform linux/arm64 -t fos-player-build .
 docker run --rm -v "$PWD:/a" -w /a fos-player-build make app test
 ```
 
-FFmpeg and libbluray come with FOS TV. libdvdread and libcdio are linked into the program. FOS TV needs the GStreamer plugin `deinterlace` for interlaced discs.
+FFmpeg and libbluray come with FOS TV. libdvdread and libcdio are linked into the program; their sources are attached to each release. FOS TV needs the GStreamer plugin `deinterlace` for interlaced discs.
 
 ## How it works
 
